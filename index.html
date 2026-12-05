@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120d08">
+  <title>Wild Bounty — 3D Slot Game</title>
+</head>
+<body>
+  <div id="app">
+    <div id="scene" aria-hidden="true"></div>
+    <main class="game-shell">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">★</span><div><strong>WILD BOUNTY</strong><small>THE FRONTIER AWAITS</small></div></div>
+        <div class="top-actions"><span class="status-dot"></span><span>DEMO MODE</span><button id="sound-toggle" class="icon-button" aria-label="Toggle sound">♫</button></div>
+      </header>
+      <section class="game-area">
+        <div class="eyebrow">WANTED • GOLD • GLORY</div>
+        <h1>CLAIM YOUR <em>BOUNTY</em></h1>
+        <p class="subtitle">A frontier adventure in every spin</p>
+        <section class="machine" aria-label="Slot machine">
+          <div class="machine-top"><span>★ FRONTIER FORTUNE ★</span><span class="machine-lights">● ● ● ● ●</span></div>
+          <div id="reels" class="reels" aria-live="polite"></div>
+          <div class="machine-bottom"><span>5 REELS</span><span>3 ROWS</span><span>WILD WEST EDITION</span></div>
+        </section>
+        <div class="win-message" id="message">PLACE YOUR BET AND SPIN</div>
+        <section class="controls">
+          <div class="wallet">
+            <div><small>VIRTUAL CREDITS</small><strong id="balance">1,000</strong></div>
+            <div><small>LAST WIN</small><strong id="last-win">0</strong></div>
+          </div>
+          <div class="bet-controls">
+            <button id="bet-down" class="small-button" aria-label="Decrease bet">−</button>
+            <div class="bet-value"><small>BET</small><strong id="bet">10</strong></div>
+            <button id="bet-up" class="small-button" aria-label="Increase bet">+</button>
+          </div>
+          <button id="spin" class="spin-button"><span>SPIN</span><small>LET IT RIDE</small></button>
+        </section>
+        <div class="legend"><span>★ WILD substitutes for regular symbols</span><span>✦ SCATTER awards a demo bonus</span></div>
+      </section>
+      <footer>WILD BOUNTY • ENTERTAINMENT DEMO • VIRTUAL CREDITS ONLY</footer>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
